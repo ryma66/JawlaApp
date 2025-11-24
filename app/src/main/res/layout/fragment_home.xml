@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.home.HomeFragment">
+
+    <TextView
+        android:id="@+id/textView_titre_eljam"
+        android:layout_width="149dp"
+        android:layout_height="26dp"
+        android:layout_marginStart="120dp"
+        android:layout_marginTop="52dp"
+        android:text="Amphithéatre d'El Jem"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView_amphitheatre"
+        android:layout_width="360dp"
+        android:layout_height="296dp"
+        android:layout_marginBottom="280dp"
+        android:src="@drawable/eljemamphitheatertour"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView_titre_eljam"
+        app:layout_constraintVertical_bias="0.421"
+        tools:layout_editor_absoluteX="16dp" />
+
+    <TextView
+        android:id="@+id/textView_description"
+        android:layout_width="348dp"
+        android:layout_height="82dp"
+        android:layout_marginStart="28dp"
+        android:text="L'amphithéâtre d'El Jem, aussi appelé Colisée de Thysdrus, est un amphithéâtre romain situé dans l'actuelle ville tunisienne d'El Jem, l'antique Thysdrus de la province romaine d'Afrique.
+
+Construit vraisemblablement vers le premier tiers du IIIe siècle, même si sa datation a fait l'objet de débats, il prend la succession de deux édifices du même genre, dont l'étude a permis d'analyser la genèse de ces constructions monumentales destinées aux loisirs."
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_amphitheatre"
+        app:layout_constraintVertical_bias="0.378" />
+
+    <Button
+        android:id="@+id/btnvisit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="160dp"
+        android:layout_marginTop="652dp"
+        android:backgroundTint="@color/app_color"
+        android:text="@string/visit_btn_text"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
